@@ -1,7 +1,7 @@
 // Short editions share the original equations, slider and scientific figures.
 const edition = (() => {
  const languages = {
-  en:'English', 'zh-Hans':'简体中文', fr:'Français', de:'Deutsch', it:'Italiano',
+  en:'English', ar:'العربية', 'zh-Hans':'简体中文', fr:'Français', de:'Deutsch', hi:'हिन्दी', id:'Bahasa Indonesia', it:'Italiano',
   ja:'日本語', ko:'한국어', pl:'Polski', 'pt-BR':'Português (Brasil)', ru:'Русский',
   es:'Español', uk:'Українська', tlh:'tlhIngan Hol'
  };
@@ -13,9 +13,10 @@ const edition = (() => {
  let saved;
  try{saved=localStorage.getItem(pref)}catch{}
  const lang=valid(requested)?requested:valid(saved)?saved:'en';
- const locale=lang==='tlh'?'en':lang;
+ const locale=lang==='tlh'?'en':lang==='ar'?'ar-u-nu-arab':lang;
  const switcher=document.querySelector('#switch');
  const picker={
+  ar:['اختر لغتك','إغلاق'], hi:['अपनी भाषा चुनें','बंद करें'], id:['Pilih bahasa','Tutup'],
   en:['Choose your language','Close'], 'zh-Hans':['选择语言','关闭'],
   de:['Sprache wählen','Schließen'], fr:['Choisissez votre langue','Fermer'],
   it:['Scegli la lingua','Chiudi'], ja:['言語を選択','閉じる'], ko:['언어 선택','닫기'],
@@ -24,6 +25,7 @@ const edition = (() => {
   uk:['Виберіть мову','Закрити'], tlh:['Hol yIwIv','yISoQmoH']
  };
  const [title,close]=picker[lang];
+ document.documentElement.dir=lang==='ar'?'rtl':'ltr';
  dialog.lang=lang;
  document.querySelector('#choose').textContent=title;
  const dismiss=document.querySelector('#close');
@@ -41,7 +43,7 @@ const edition = (() => {
   if(!valid(code)) continue;
   const a=document.createElement('a'),dest=new URL(url);
   dest.searchParams.set('lang',code);
-  a.href=dest.href;a.hreflang=code;a.lang=code;a.textContent=label;
+  a.href=dest.href;a.hreflang=code;a.lang=code;a.dir='auto';a.textContent=label;
   if(code==='tlh')a.append(' · Klingon');
   if(code===lang&&(valid(saved)||valid(requested)))a.setAttribute('aria-current','true');
   a.onclick=e=>{
@@ -100,7 +102,13 @@ const edition = (() => {
  panel.querySelector('#plot').setAttribute('aria-label',t[7]);
  main.append(panel);paragraph(7);paper(0,'I',8);
  heading(9);paragraph(10);
- grid.querySelectorAll('th,td').forEach((e,i)=>e.textContent=[table[0],table[1],'300 km','≈ 4 km/s',table[2],'≈ 8 cm/s'][i]);
+ const units={
+  ar:['٣٠٠ كم','نحو ٤ كم/ث','نحو ٨ سم/ث'],
+  hi:['300 किमी','लगभग 4 किमी/सेकंड','लगभग 8 सेमी/सेकंड'],
+  id:['300 km','≈ 4 km/detik','≈ 8 cm/detik']
+ };
+ const [radius,fast,slow]=units[lang]||['300 km','≈ 4 km/s','≈ 8 cm/s'];
+ grid.querySelectorAll('th,td').forEach((e,i)=>e.textContent=[table[0],table[1],radius,fast,table[2],slow][i]);
  main.append(grid);paragraph(12);figure(0,13);paper(1,'I',8);
  heading(14);paragraph(15);figure(1,16);paper(2,'II',17);
  heading(18);paragraph(19);figure(2,20);paragraph(21);paper(3,'III',22);
