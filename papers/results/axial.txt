@@ -1,0 +1,8 @@
+ok angular constraint
+ok axial x-angle residual
+ok axial time-angle residual
+ok synchronous t-angle
+ok radial component subleading
+ok angular strain coefficient
+ok reflection slope and residue agree
+Axial checks passed.

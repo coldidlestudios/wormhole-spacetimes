@@ -1,0 +1,9 @@
+OK boost cross term
+OK radial profile
+OK transverse profile
+OK radial throat
+OK transverse throat
+OK Schwarzschild radial at y != 0
+OK Schwarzschild lateral at y != 0
+OK Jacobi solution transverse
+OK Jacobi solution radial

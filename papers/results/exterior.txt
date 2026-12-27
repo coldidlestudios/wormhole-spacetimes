@@ -1,0 +1,7 @@
+dps, order, R, P, inner current error 34 58 90 0.020329134083259325107638857 7.416e-28
+dps, order, R, P, inner current error 34 58 135 0.020329134083259325106533358 7.416e-28
+dps, order, R, P, inner current error 34 58 200 0.020329134083259325106533315 7.416e-28
+dps, order, R, P, inner current error 45 78 100 0.020329134083259325106533352 1.893e-37
+dps, order, R, P, inner current error 45 78 160 0.020329134083259325106533315 1.893e-37
+dps, order, R, P, inner current error 45 78 240 0.020329134083259325106533315 1.893e-37
+Independent limiting exterior power 0.020329134083259325106533

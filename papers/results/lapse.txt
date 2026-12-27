@@ -1,0 +1,13 @@
+OK general first variation
+OK radial relabelling of the entire equation
+OK fixed-areal-radius combination
+Relabel x by x+eps*x locally. Apparent flux derivative at x=1: 48
+OK vacuum mass variation, apparent flux
+OK spatial term restores vacuum equation
+OK DS half resistance integrand
+OK unit drop flux asymptotic
+OK far source fraction asymptotic
+lambda, flux for unit drop, fraction reaching opposite end for source r=1.5 with equal end values
+0.1 0.016825511259068508 0.024414910672267042
+0.01 0.0016015859649675048 0.0023446711019393086
+0.0001 1.591650742636468e-05 2.33033840180725e-05

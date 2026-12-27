@@ -1,0 +1,26 @@
+ok tensor harmonic constraint
+ok Einstein (0, 0)
+ok Einstein (0, 1)
+ok Einstein (0, 2)
+ok Einstein (1, 1)
+ok Einstein (1, 2)
+ok Einstein (2, 2)
+ok Einstein (3, 3)
+ok scalar divergence
+ok decoupled scalar wave
+ok sourced metric wave
+ok inverse Derivative(P(x), x)
+ok inverse Derivative(K(x), x)
+ok inverse Derivative(H(x), x)
+ok inverse Derivative(u(x), x)
+ok intertwining operator
+ok synchronous tt
+ok synchronous tx
+ok synchronous tA
+ok zero spatial trace
+ok radial angular term
+ok longitudinal term
+ok reflectionless axial solution
+ok outgoing Green function at reflection zero
+ok signed reflected flux
+All massless polar identities passed.

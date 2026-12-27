@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What gets through a wormhole?</title>
+<meta name="description" content="Four calculations about signals, falling travellers and gravity in wormholes that exist only on paper.">
+<style>
+:root{color-scheme:light;--ink:#1b1d21;--soft:#5b616b;--rule:#d9dce1;--blue:#1f5fa8;--grey:#6d737c;--bg:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 4rem}
+h1{font-size:2.5rem;line-height:1.12;margin:0 0 1rem;letter-spacing:-.01em}
+h2{font-size:1.5rem;line-height:1.25;margin:3rem 0 .6rem}
+p{margin:0 0 1.05rem}
+a{color:var(--blue)}
+.note,figcaption,table,.panel,footer{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.note{font-size:.92rem;line-height:1.5;color:var(--soft);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:.8rem 0;margin:1.5rem 0 2rem}
+figure{margin:1.6rem 0}
+figure img{display:block;width:100%;max-width:32rem;margin:0 auto;height:auto}
+figcaption{font-size:.88rem;line-height:1.45;color:var(--soft);margin-top:.6rem}
+.panel{border:1px solid var(--rule);border-radius:6px;padding:1rem;margin:1.6rem 0;font-size:.95rem;line-height:1.45}
+.panel label{display:flex;justify-content:space-between;gap:1rem;font-weight:600}
+.panel input{width:100%;margin:.6rem 0 .4rem;accent-color:var(--blue)}
+.panel svg{display:block;width:100%;height:auto}
+.panel svg text{font:13px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--soft)}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:.4rem 0 .8rem}
+.read b{display:block;font-size:1.55rem;line-height:1.2;font-variant-numeric:tabular-nums}
+.read div:first-child b{color:var(--blue)}
+.read span{color:var(--soft);font-size:.88rem}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.4}
+th,td{text-align:left;vertical-align:top;padding:.55rem .75rem .55rem 0;border-bottom:1px solid var(--rule)}
+footer{font-size:.9rem;line-height:1.5;color:var(--soft);border-top:1px solid var(--rule);margin-top:3rem;padding-top:1rem}
+@media(max-width:30rem){h1{font-size:2rem}body{font-size:17px}.panel svg text{font-size:19px}}
+</style>
+</head>
+<body>
+<main>
+<h1>What gets through a wormhole?</h1>
+<p>Nobody has ever seen a wormhole. Physicists still write them down, because the equations of gravity let you ask exact questions about a shape even when nobody knows how to build it. We took some of those published shapes and asked what would happen if you sent something through.</p>
+<div class="note">This is hobby research done with AI systems. No physicist has reviewed it, and it may contain mistakes. It does not show that wormholes exist or could be made. Every wormhole here needs a form of matter nobody has found in the amounts required.</div>
+
+<h2>A hum gets through. A click mostly doesn’t.</h2>
+<p>Picture a corridor with a half-silvered mirror at each end. That is roughly what one well-known model wormhole looks like to a radio wave: a barrier on each side of the throat, with room to bounce between them.</p>
+<p>Play a steady tone at just the right pitch and the bounces line up. Each one adds to the last until the whole signal passes. Send a short click and there is nothing to line up with. In our main example only 0.04% of its energy arrives on the first pass. Even if you wait for every echo, you collect about 1%.</p>
+<p>So we asked how much energy you can deliver by a deadline if you shape the pulse as cleverly as possible. Move the slider to set the deadline.</p>
+
+<div class="panel" id="lab">
+<label for="n"><span>Listening time</span><span id="nout">115 round trips</span></label>
+<input id="n" type="range" min="0" max="300" value="206" aria-describedby="labnote">
+<div class="read"><div><b id="known">50.3%</b><span>best possible, if the sender knows how the echoes will line up</span></div><div><b id="blind">1.02%</b><span>best guarantee, if the sender does not</span></div></div>
+<svg id="plot" viewBox="0 0 612 274" role="img" aria-label="Energy delivered against listening time. The best possible curve climbs from almost nothing to nearly all, crossing one half at 115 round trips. The guaranteed curve never rises above about one percent."></svg>
+<div class="note" id="labnote" style="border:0;margin:0;padding:.3rem 0 0">One round trip is the time for an echo to cross between the barriers and back. The curves are the ideal limit of a very deep throat with nothing absorbed on the way.</div>
+</div>
+<noscript><figure><img src="figures/deadline.svg" alt="Energy received rises slowly with the number of round trips and passes one half at 115."></figure></noscript>
+
+<p>It takes 115 round trips to get half the energy through. Not knowing how the echoes will line up is far more costly than being impatient. In that case, no pulse chosen in advance can promise more than about 1%, however long you wait. A sender who can listen to one clear echo first does almost as well as one who knew all along.</p>
+<p><a href="01-Signals-and-tides.pdf">Paper I: Finite-time transmission and tidal impulses</a></p>
+
+<h2>Falling through: a brutal squeeze, very briefly</h2>
+<p>Now fall in. Near the throat, gravity squeezes you along your direction of travel and stretches you sideways. In this model, the closer the throat is to being a black hole, the stronger that gets, with no upper limit.</p>
+<p>The time you spend there shrinks as well. For loose particles falling side by side, the two effects balance and the total jolt settles to a fixed size.</p>
+<p>Fixed does not mean gentle. It depends on how big the wormhole is.</p>
+<div class="scroll"><table>
+<thead><tr><th>Throat radius</th><th>Sideways kick between two loose objects 2 m apart</th></tr></thead>
+<tbody><tr><td>300 km</td><td>about 4 km/s</td></tr><tr><td>15 million km, about 22 times the Sun’s radius</td><td>about 8 cm/s</td></tr></tbody>
+</table></div>
+<p>In our example, the larger one keeps the peak sideways pull across 2 metres down to about one Earth gravity. A light signal would take about 19 minutes to cross it.</p>
+<figure><img src="figures/jacobi.svg" alt="Two pairs of particles start the same distance apart. After the throat one pair spreads to nearly twice the distance and the other closes to about three quarters."><figcaption>Two pairs of falling particles, before and after the throat at time zero. The pair side by side drifts apart. The pair in line closes up.</figcaption></figure>
+<p>This is also in <a href="01-Signals-and-tides.pdf">Paper I</a>.</p>
+
+<h2>Two kinds of ripple, one set of notes</h2>
+<p>Gravitational waves come in two families, called axial and polar. Around the simplest wormhole they ring at exactly the same frequencies, like two bells tuned alike. It is tempting to conclude that they behave alike.</p>
+<p>They don’t. At one particular frequency the axial wave passes through with no reflection at all. The polar wave at that frequency sends back a gravitational wave with 8% of the power that came in. The books still balance, because the strange field holding this wormhole open carries negative energy and reflects exactly minus 8%.</p>
+<figure><img src="figures/polar-zero.svg" alt="Reflected gravitational power against frequency. At the marked frequency the axial curve touches zero while the polar curve is at 0.081."><figcaption>Reflected gravitational power near the special frequency. The axial wave touches zero. The polar wave does not.</figcaption></figure>
+<p><a href="02-Polar-scattering.pdf">Paper II: Polar and axial gravitational scattering</a></p>
+
+<h2>Deep notes hardly pass, and it is easy to get the number wrong</h2>
+<p>Very low frequencies struggle to get through. For the simplest radio signal, others have shown that halving the frequency cuts the power that gets through by a factor of 64. We worked out the exact strength of that law for every wave pattern and extended it to one family of gravitational waves, where halving costs a factor of 1,024.</p>
+<p>Some wormhole shapes have a barrier that fades away very slowly. A computer has to stop calculating somewhere. In one case, stopping at 50 throat radii gives an answer too large by a factor of 1 followed by about 147 zeros. The barrier does not end until about 494 radii.</p>
+<figure><img src="figures/cut.svg" alt="The logarithm of the transmitted power falls from 0 to about minus 200 as the calculation is extended to 494 radii, then levels off."><figcaption>The answer you get for the power, depending on where you stop. The vertical scale counts powers of ten.</figcaption></figure>
+<p>Steady gravity has a different catch. Put a mass on one side and ask what is felt on the other. The equations alone don’t settle it. You also have to say what is true far away on each side, and in our example the answer changes about thirtyfold with that choice.</p>
+<p><a href="03-Transmission-and-static-fields.pdf">Paper III: Transmission at low frequency and static boundary data</a></p>
+
+<h2>Does it hold together?</h2>
+<p>We checked one proposed wormhole with magnetically charged mouths. Outside a single mouth, treated on its own, one set of small disturbances cannot feed on the geometry and grow. That is a proof about the outside only. What happens where the mouth joins the throat could still spoil it.</p>
+<p>We also looked at throats that move. In one common way of writing them, a moving throat creates a point where the curvature becomes infinite. Written another way, a throat can grow or shrink smoothly. The choice is not cosmetic, because the two describe different spaces.</p>
+<p><a href="04-Stability-curvature-and-tides.pdf">Paper IV: Exterior stability, curvature and tidal forces</a></p>
+
+<h2>What this doesn’t tell you</h2>
+<p>These are answers about shapes that someone assumed. They say nothing about how a wormhole could form, what would hold it open, or whether the whole thing would survive the traffic. We have not established that any of these results is new. If a number here differs from one in a published paper, treat ours as the unchecked one.</p>
+<p>Corrections are welcome, especially from people who do this for a living.</p>
+
+<h2>Check it yourself</h2>
+<p>All four papers are in <a href="Wormhole-spacetimes.pdf">one PDF</a>. The <a href="README.md">README</a> explains how to rerun the calculations, and the <a href="SOURCES.md">source list</a> gives the exact versions of the work we relied on. The wormhole shapes and much of the groundwork belong to the physicists cited there.</p>
+
+<footer>AI systems from OpenAI, Google and Anthropic did the derivations, programs and writing, directed by a person who is not a trained physicist. Each paper lists which system did what. 21 December 2026.</footer>
+</main>
+<script>
+(function(){
+const P=0.020329134083,r=1-P,$=i=>document.getElementById(i);
+function best(n){ // largest fraction received by the end of interval n, Paper I
+  if(n===1)return P*P;
+  let a=1e-12,b=Math.PI/(n+1)*1.01;
+  const f=x=>n*x+Math.atan2(Math.sin(x),Math.cos(x)-r)-Math.PI;
+  for(let i=0;i<80;i++){const m=(a+b)/2;f(m)>0?b=m:a=m}
+  return P*P/(P*P+4*r*Math.sin(a/2)**2);
+}
+const blind=n=>P/(2-P)*(1-Math.pow(r,2*n)),at=v=>Math.round(Math.pow(10,v/100));
+const X=n=>52+Math.log10(n)/3*530,Y=v=>225-v*205;
+const line=f=>{let d='';for(let v=0;v<=300;v+=3){const n=Math.pow(10,v/100),k=Math.max(1,Math.round(n));d+=(v?'L':'M')+X(k).toFixed(1)+' '+Y(f(k)).toFixed(1)}return d};
+let s='';
+for(const v of [0,.25,.5,.75,1])s+=`<line x1="52" x2="582" y1="${Y(v)}" y2="${Y(v)}" stroke="#e4e6ea"/><text x="44" y="${Y(v)+4}" text-anchor="end">${v*100}%</text>`;
+for(const n of [1,10,100,1000])s+=`<text x="${X(n)}" y="244" text-anchor="middle">${n.toLocaleString('en')}</text>`;
+s+=`<text x="317" y="264" text-anchor="middle">Round trips</text>`;
+s+=`<path d="${line(blind)}" fill="none" stroke="#6d737c" stroke-width="2.5" stroke-dasharray="6 4"/><path d="${line(best)}" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>`;
+s+=`<text x="${X(330)}" y="${Y(.62)}">Best possible</text><text x="${X(230)}" y="${Y(.05)}">Best guarantee</text>`;
+s+=`<line id="mk" y1="20" y2="225" stroke="#1b1d21"/><circle id="c1" r="5" fill="#1f5fa8"/><circle id="c2" r="5" fill="#6d737c"/>`;
+$('plot').innerHTML=s;
+const pc=v=>v<.1?(v*100).toFixed(2)+'%':(v*100).toFixed(1)+'%';
+function draw(){
+  const n=at(+$('n').value),k=best(n),b=blind(n),t=n.toLocaleString('en')+(n===1?' round trip':' round trips');
+  $('nout').textContent=t;$('n').setAttribute('aria-valuetext',t);
+  $('known').textContent=pc(k);$('blind').textContent=pc(b);
+  $('mk').setAttribute('x1',X(n));$('mk').setAttribute('x2',X(n));
+  $('c1').setAttribute('cx',X(n));$('c1').setAttribute('cy',Y(k));$('c2').setAttribute('cx',X(n));$('c2').setAttribute('cy',Y(b));
+}
+$('n').addEventListener('input',draw);draw();
+})();
+</script>
+</body>
+</html>

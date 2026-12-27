@@ -1,0 +1,4 @@
+Exact P 813165363330373/40000000000000000 x chosen 183139/100000000000 pilot fraction for lower test 0.0028610088279841937
+Whole arc covered in 6 cells with 8 levels
+Verified 2.91298e-6 < largest matched complex error < 2.91300e-6
+Rounded displays only 2.9129873115618244e-06 2.912991331637456e-06

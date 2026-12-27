@@ -1,0 +1,6 @@
+PASS Ricci contraction versus warped sphere
+PASS source and flux including time derivative of A
+moving root scalar 3/8
+moving root energy 1/2
+moving root mixed 1/2
+PASS regular moving minimum 2*(2*h(t)**3*Derivative(h(t), (t, 2)) + h(t)**2*Derivative(h(t), t)**2 - h(t)**2)/h(t)**4

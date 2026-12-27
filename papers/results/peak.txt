@@ -1,0 +1,10 @@
+Verified radial reduction
+Verified transverse reduction
+Verified radial upper factorization
+Verified radial lower remainder
+Verified transverse slope
+Verified scale monotonicity
+Verified transverse initial sign
+Verified radial at throat
+Verified transverse at throat
+Peak checks passed. Maximal absolute coefficients occur at the throat for s>=4.

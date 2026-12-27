@@ -1,0 +1,14 @@
+I. Fixed input, signs - and + at pi/2: 0.4765624999999999 0.16406249999999997
+Negative sign, optimal input [ 6.18866382e-01-7.57892734e-17j -8.11451541e-17-6.62600467e-01j
+ -4.21859007e-01+6.56001790e-18j]
+Energy for this input and its conjugate 0.5380208914709715 0.14197068262324536
+Phase-average diagonal 21/64 5/16 1/4
+A unit input in the first interval gives 21/64 for every phase by inspection.
+IV. Controls on transmitted power
+Constant potential, predicted and backward readout 0.0 1.0 1.0
+Constant potential, predicted and backward readout 0.9799999999999999 0.4199743416140261 0.41997434161402647
+X=50 backward power 2.0984545761e-54
+Differences in ln T, phase method and RK4 (16k,32k) minus backward -1.4211e-14 4.3300e-11 2.6148e-12
+X=280 backward power 2.0464554952e-162
+Differences in ln T, phase method and RK4 (16k,32k) minus backward 2.8422e-13 4.3745e-08 2.7564e-09
+No tail inference uses these two cuts alone. See broad_certificate.py.

@@ -1,0 +1,21 @@
+PASS 7.25 plus coupling symmetric
+PASS 7.26 determinant, without
+PASS 7.26 determinant, with
+PASS three channels, exact finite q
+PASS 9.2 original differential equation
+PASS 9.2 zeroes both squares
+PASS integrated gradient on the extremal exterior
+PASS scaled potential trial energy
+Unnormalized trial at L=6, a=m=q=1. Gradient 8/15 extra potential at 5 percent -2/75
+PASS 7.29 independent light limit
+PASS 10.11 exact unexpanded one-loop form
+PASS 10.14 zeroes both squares
+PASS 10.14 independently in differential equation
+PASS turn off loop and coupling
+PASS 7.20 drift integrating factor
+PASS 7.21 frequency weight
+PASS alpha zeroth coefficient
+PASS alpha first coefficient including App C
+REJECT wrong S sign
+REJECT omit dielectric derivative
+REJECT drop drift weight

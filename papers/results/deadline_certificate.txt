@@ -1,0 +1,5 @@
+0.49923122839 < E(114) < 0.49923122840
+0.50281801624 < E(115) < 0.50281801625
+N = 114 half-energy crossing between 0.02036666911 and 0.02036666912
+N = 115 half-energy crossing between 0.02019214665 and 0.02019214666
+First whole window reaching half is 115 throughout [0.0202, 0.02036].

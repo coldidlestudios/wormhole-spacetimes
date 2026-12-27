@@ -1,0 +1,32 @@
+b 11.327478081 h 0.188791301 X 0 correction 0 rise 1.00 time_fraction 1.000000000000 balance 0 pre 0
+b 11.327478081 h 0.377582603 X 150 correction 0 rise 1.00 time_fraction 0.499727171122 balance -9.21e-15 pre 0
+b 11.327478081 h 0.188791301 X 150 correction 0 rise 1.00 time_fraction 0.500029682589 balance -6.33e-15 pre 0
+b 11.327478081 h 0.094395651 X 150 correction 0 rise 1.00 time_fraction 0.499073911691 balance 3.11e-15 pre 0
+change between two finest grids -0.0009557708980000301
+b 11.327478081 h 0.377582603 X 150 correction 1 rise 1.00 time_fraction 0.498550928805 balance -4.33e-15 pre 0
+b 11.327478081 h 0.188791301 X 150 correction 1 rise 1.00 time_fraction 0.498631625397 balance -2.44e-15 pre 0
+b 11.327478081 h 0.094395651 X 150 correction 1 rise 1.00 time_fraction 0.498655368118 balance 2.22e-15 pre 0
+change between two finest grids 2.374272099997521e-05
+b 11.327478081 h 0.094395651 X 300 correction 1 rise 1.00 time_fraction 0.498646186764 balance 2.22e-15 pre 0
+b 11.327478081 h 0.047197825 X 150 correction 0 rise 1.00 time_fraction 0.498770472750 balance -1.11e-15 pre 0
+b 11.327478081 h 0.047197825 X 300 correction 1 rise 1.00 time_fraction 0.498652348159 balance -4.11e-15 pre 0
+b 11.327478081 h 0.047197825 X 600 correction 1 rise 1.00 time_fraction 0.498648385699 balance -1.07e-14 pre 0
+spectral answer, differences at 4 and 8 times initial resolution 0.498646371 -1.8423599995598394e-07 5.977159000025711e-06 2.01469900001916e-06
+b 11.327478081 h 0.094395651 X 300 correction 1 rise -1.00 time_fraction 0.377494385029 balance -8.99e-15 pre 0
+time domain repeated train, transmitted by 115 0.377494385029
+b 27.032963008 h 0.415891739 X 150 correction 0 rise 1.00 time_fraction 0.500420772587 balance 4.44e-16 pre 0
+b 27.032963008 h 0.207945869 X 150 correction 0 rise 1.00 time_fraction 0.502026028375 balance 1.55e-14 pre 0
+b 27.032963008 h 0.103972935 X 150 correction 0 rise 1.00 time_fraction 0.500896102607 balance -3.04e-14 pre 0
+change between two finest grids -0.001129925767999973
+b 27.032963008 h 0.415891739 X 150 correction 1 rise 1.00 time_fraction 0.500346341551 balance -1.67e-15 pre 0
+b 27.032963008 h 0.207945869 X 150 correction 1 rise 1.00 time_fraction 0.500368150048 balance 1.2e-14 pre 0
+b 27.032963008 h 0.103972935 X 150 correction 1 rise 1.00 time_fraction 0.500379035247 balance -1.37e-14 pre 0
+change between two finest grids 1.088519900005469e-05
+b 27.032963008 h 0.103972935 X 300 correction 1 rise 1.00 time_fraction 0.500374682870 balance -1.58e-14 pre 0
+b 27.032963008 h 0.051986467 X 150 correction 0 rise 1.00 time_fraction 0.500517766692 balance 2.62e-14 pre 0
+b 27.032963008 h 0.051986467 X 300 correction 1 rise 1.00 time_fraction 0.500377747841 balance 2.8e-14 pre 0
+b 27.032963008 h 0.051986467 X 600 correction 1 rise 1.00 time_fraction 0.500376135406 balance 5.22e-14 pre 0
+spectral answer, differences at 4 and 8 times initial resolution 0.50037553 -8.471300000367776e-07 2.2178409999629167e-06 6.054059999982542e-07
+b 27.032963008 h 0.103972935 X 300 correction 1 rise -1.00 time_fraction 0.408273096665 balance 1.91e-14 pre 0
+time domain repeated train, transmitted by 115 0.408273096665
+Time-domain controls passed.

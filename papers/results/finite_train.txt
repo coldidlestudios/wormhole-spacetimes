@@ -1,0 +1,20 @@
+lambda=2.448811106e-06 b=27.03296301 phase=-1.07e-09 complex residual=4.32e-10
+  N    energy by N    received ever    omitted in    frozen error   grid change
+ 10 0.0290451330   0.0970656456   2.48e-06    -6.68e-09      1.91e-07
+114 0.4060066657   0.4684175948   9.41e-08    -3.75e-09      -4.32e-08
+115 0.4083366319   0.4701262891   9.26e-08    -3.72e-09      -4.17e-08
+lambda=2.959587321e-22 b=100.33679159 phase=-5.44e-11 complex residual=2.61e-09
+  N    energy by N    received ever    omitted in    frozen error   grid change
+ 10 0.0168041441   0.0842784946   3.12e-09    -7.72e-12      4.31e-09
+114 0.4961118403   0.5830986496   1.19e-10    -4.35e-12      2.32e-09
+115 0.4995757665   0.5858637642   1.18e-10    -4.31e-12      2.16e-09
+lambda=9.817917161e-68 b=309.77630183 phase=-2.36e-10 complex residual=8.81e-09
+  N    energy by N    received ever    omitted in    frozen error   grid change
+ 10 0.0160196490   0.0832858269   7.01e-11    -1.91e-13      8.61e-11
+114 0.4990442252   0.5866621504   2.68e-12    -1.1e-13      1.46e-10
+115 0.5026199268   0.5895038991   2.64e-12    -1.08e-13      1.41e-10
+lambda=3.256923582e-113 b=519.21581207 phase=-4.18e-10 complex residual=1.5e-08
+  N    energy by N    received ever    omitted in    frozen error   grid change
+ 10 0.0159610745   0.0832105246   7.01e-11    -1.91e-13      1.11e-11
+114 0.4991687276   0.5868240424   2.68e-12    -1.11e-13      7.13e-12
+115 0.5027516259   0.5896702911   2.64e-12    -1.09e-13      6.17e-12
