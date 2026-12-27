@@ -4,6 +4,8 @@ While building *Ephemeris Drift*, we wanted to know what a pilot would see appro
 
 **[Try the interactive introduction](https://coldidlestudios.github.io/wormhole-spacetimes/)** · [Read the four papers in one PDF](papers/Wormhole-spacetimes.pdf) · [Sources and references](papers/SOURCES.md) · [Reproduce the calculations](papers/README.md#rerunning-the-calculations)
 
+The interactive introduction offers the full English text, eleven condensed translations and a playful Klingon adaptation. Choose a language on your first visit or use the menu at the top. The original figures and papers are in English.
+
 These are **AI-assisted hobby research drafts**, dated 21 December 2026. They have not been peer reviewed. They explore mathematical models from the literature. They give no evidence that traversable wormholes exist or could be built. We make no claim of novelty.
 
 | Paper | Question |
