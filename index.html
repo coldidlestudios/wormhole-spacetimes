@@ -37,13 +37,16 @@ footer{font-size:.9rem;line-height:1.5;color:var(--soft);border-top:1px solid va
 body:has(dialog[open]){overflow:hidden}
 dialog{width:min(36rem,94vw);border:1px solid var(--rule);padding:clamp(20px,4vw,40px);color:var(--ink);background:white;max-height:94dvh}
 dialog::backdrop{background:#f5f5f3f7;backdrop-filter:blur(6px)}
+#close{position:absolute;top:clamp(10px,calc(4vw - 8px),32px);right:clamp(10px,calc(4vw - 8px),32px);width:2.5rem;height:2.5rem;border:0;background:white;color:var(--soft);font:1.45rem/1 system-ui;cursor:pointer}
+#close:hover{color:var(--blue)}
+dialog .folio{padding-right:2.3rem}
 dialog h2:focus{outline:none}
 dialog h2{margin:1.2rem 0 1.5rem;font:normal clamp(1.65rem,5vw,2.3rem)/1.12 Georgia,serif}
 dialog .folio,body>header{display:flex;align-items:center;justify-content:space-between;color:var(--soft);font:small-caps 16px Georgia,serif;letter-spacing:.06em;border-bottom:1px solid var(--ink);padding-bottom:.65rem}
 dialog nav{display:grid;grid-template-columns:repeat(2,1fr);gap:0 1.5rem}
 dialog a{padding:.65rem .15rem;border-top:1px solid var(--rule);text-decoration:none;font:1rem/1.5 system-ui,sans-serif}
 dialog a:hover,dialog a:focus-visible,dialog a[aria-current]{background:#eef4fa}
-dialog a:last-child{grid-column:1/-1;text-align:center;font-size:.92rem}
+dialog a[lang="tlh"]{grid-column:1/-1;text-align:center;font-size:.92rem}
 body>header{max-width:39.5rem;margin:1.4rem auto 0;width:calc(100% - 2.5rem)}
 #switch{font:1rem system-ui;background:none;color:var(--blue);border:none;cursor:pointer;padding:.45rem}
 main{padding-top:2rem;overflow-wrap:anywhere}
@@ -56,7 +59,7 @@ html:not([lang=en]) .read div:last-child:before{border-top:3px dashed #6d737c}
 <body>
 <dialog lang="en" aria-labelledby="choose">
 <div class="folio"><span>Ephemeris Drift</span><svg aria-hidden="true" width="52" height="26" viewBox="0 0 52 26" fill="none" stroke="currentColor"><ellipse cx="9" cy="13" rx="6" ry="12"/><ellipse cx="43" cy="13" rx="6" ry="12"/><path d="M9 1Q26 18 43 1M9 25Q26 8 43 25M0 13H52" stroke="#1f5fa8"/></svg></div>
-<h2 id="choose" tabindex="-1" autofocus>Choose your language</h2><nav></nav>
+<h2 id="choose" tabindex="-1" autofocus>Choose your language</h2><button type="button" aria-label="Close" id="close">×</button><nav></nav>
 </dialog>
 <header><span>Ephemeris Drift</span><button id="switch" aria-haspopup="dialog" hidden>English</button></header>
 <main>
@@ -73,7 +76,7 @@ html:not([lang=en]) .read div:last-child:before{border-top:3px dashed #6d737c}
 <label for="n"><span>Listening time</span><span id="nout">115 round trips</span></label>
 <input id="n" type="range" min="0" max="300" value="206" aria-describedby="labnote">
 <div class="read"><div><b id="known">50.3%</b><span>best possible, if the sender knows how the echoes will line up</span></div><div><b id="blind">1.02%</b><span>best guarantee, if the sender does not</span></div></div>
-<svg id="plot" viewBox="0 0 612 274" role="img" aria-label="Energy delivered against listening time. The best possible curve climbs from almost nothing to nearly all, crossing one half at 115 round trips. The guaranteed curve never rises above about one percent."></svg>
+<svg id="plot" viewBox="0 0 632 302" role="img" aria-label="Energy delivered against listening time. The best possible curve climbs from almost nothing to nearly all, crossing one half at 115 round trips. The guaranteed curve never rises above about one percent."></svg>
 <div class="note" id="labnote" style="border:0;margin:0;padding:.3rem 0 0">One round trip is the time for an echo to cross between the barriers and back. The curves are the ideal limit of a very deep throat with nothing absorbed on the way.</div>
 </div>
 <noscript><figure><img src="papers/figures/deadline.svg" alt="Energy received rises slowly with the number of round trips and passes one half at 115."></figure></noscript>
@@ -101,8 +104,8 @@ html:not([lang=en]) .read div:last-child:before{border-top:3px dashed #6d737c}
 
 <h2>Deep notes hardly pass, and it is easy to get the number wrong</h2>
 <p>Very low frequencies struggle to get through. For the simplest radio signal, others have shown that halving the frequency cuts the power that gets through by a factor of 64. We worked out the exact strength of that law for every wave pattern and extended it to one family of gravitational waves, where halving costs a factor of 1,024.</p>
-<p>Some wormhole shapes have a barrier that fades away very slowly. A computer has to stop calculating somewhere. In one case, stopping at 50 throat radii gives an answer too large by a factor of 1 followed by about 147 zeros. The barrier does not end until about 494 radii.</p>
-<figure><img src="papers/figures/cut.svg" alt="The logarithm of the transmitted power falls from 0 to about minus 200 as the calculation is extended to 494 radii, then levels off."><figcaption>The answer you get for the power, depending on where you stop. The vertical scale counts powers of ten.</figcaption></figure>
+<p>Some wormhole shapes have a barrier that fades away very slowly. A computer has to stop calculating somewhere. In one case, stopping at 50 throat radii gives an answer too large by a factor of 1 followed by about 147 zeros. The wave reaches its turning point at about 494 radii. The potential continues beyond it.</p>
+<figure><img src="papers/figures/cut.svg" alt="The logarithm of the transmitted power falls from 0 to about minus 200 as the calculation is extended to 494 radii, then rises briefly around 546 radii and dips again."><figcaption>The answer you get for the power, depending on where you stop. The vertical scale counts powers of ten. The small ripple beyond the turning point shows how the result still depends on the cutoff.</figcaption></figure>
 <p>Steady gravity has a different catch. Put a mass on one side and ask what is felt on the other. The equations alone don’t settle it. You also have to say what is true far away on each side, and in our example the answer changes about thirtyfold with that choice.</p>
 <p><a href="papers/03-Transmission-and-static-fields.pdf">Paper III: Transmission at low frequency and static boundary data</a></p>
 
@@ -134,17 +137,19 @@ function best(n){ // largest fraction received by the end of interval n, Paper I
 }
 
 const blind=n=>P/(2-P)*(1-Math.pow(r,2*n)),at=v=>Math.round(Math.pow(10,v/100));
-const X=n=>52+Math.log10(n)/3*530,Y=v=>225-v*205;
+const X=n=>84+Math.log10(n)/3*510,Y=v=>225-v*205;
 const line=f=>{let d='';for(let v=0;v<=300;v+=3){const n=Math.pow(10,v/100),k=Math.max(1,Math.round(n));d+=(v?'L':'M')+X(k).toFixed(1)+' '+Y(f(k)).toFixed(1)}return d};
+const percent=digits=>new Intl.NumberFormat(edition.locale,{style:'percent',minimumFractionDigits:digits,maximumFractionDigits:digits});
+const tick=percent(0),tenths=percent(1),hundredths=percent(2);
 let s='';
-for(const v of [0,.25,.5,.75,1])s+=`<line x1="52" x2="582" y1="${Y(v)}" y2="${Y(v)}" stroke="#e4e6ea"/><text x="44" y="${Y(v)+4}" text-anchor="end">${v*100}%</text>`;
-for(const n of [1,10,100,1000])s+=`<text x="${X(n)}" y="244" text-anchor="middle">${n.toLocaleString(edition.locale)}</text>`;
-s+=`<text x="317" y="264" text-anchor="middle">${edition.axis||'Round trips'}</text>`;
+for(const v of [0,.25,.5,.75,1])s+=`<line x1="${X(1)}" x2="${X(1000)}" y1="${Y(v)}" y2="${Y(v)}" stroke="#e4e6ea"/><text x="70" y="${Y(v)+5}" text-anchor="end">${tick.format(v)}</text>`;
+for(const n of [1,10,100,1000])s+=`<text x="${X(n)}" y="253" text-anchor="middle">${n.toLocaleString(edition.locale)}</text>`;
+s+=`<text x="339" y="289" text-anchor="middle">${edition.axis||'Round trips'}</text>`;
 s+=`<path d="${line(blind)}" fill="none" stroke="#6d737c" stroke-width="2.5" stroke-dasharray="6 4"/><path d="${line(best)}" fill="none" stroke="#1f5fa8" stroke-width="2.5"/>`;
-if(!edition.axis)s+=`<text x="${X(330)}" y="${Y(.62)}">Best possible</text><text x="${X(230)}" y="${Y(.05)}">Best guarantee</text>`;
+if(!edition.axis)s+=`<text x="${X(260)}" y="${Y(.62)}">Best possible</text><text x="${X(180)}" y="${Y(.095)}">Best guarantee</text>`;
 s+=`<line id="mk" y1="20" y2="225" stroke="#1b1d21"/><circle id="c1" r="5" fill="#1f5fa8"/><circle id="c2" r="5" fill="#6d737c"/>`;
 $('plot').innerHTML=s;
-const pc=v=>(v*100).toLocaleString(edition.locale,{minimumFractionDigits:v<.1?2:1,maximumFractionDigits:v<.1?2:1})+'%';
+const pc=v=>(v<.1?hundredths:tenths).format(v);
 function draw(){
   const n=at(+$('n').value),k=best(n),b=blind(n),t=edition.axis ? edition.axis+' · '+n.toLocaleString(edition.locale) : n.toLocaleString(edition.locale)+(n===1?' round trip':' round trips');
   $('nout').textContent=t;$('n').setAttribute('aria-valuetext',t);
